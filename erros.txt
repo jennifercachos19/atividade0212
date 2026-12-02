@@ -1,0 +1,23 @@
+encontrei um erro na linha 2: o id estava errado (ID)
+
+erro no index: o script e o index não estão conectados, o progrma não podera funcionar
+
+erro na linha 16: message não declarada, necessita cria-la
+erro na linha 13: titulo não declarado
+
+erro na linha 8: em maiusculo a primeira letra
+
+erro na linha 15: falta no carch: (erro), ja que esta erro.message: o correto seria este ->
+[
+catch (erro){
+    console.error('Falha:', erro.message)
+}
+]
+
+erro na linha 11: resposta.json esta incorreto, o correto seria resposta.json() com os parenteses
+
+erro na linha 5 e 2: falta o wait e ()
+
+erro na linha 7: o correto seria if(!resposta.ok)
+
+erro na linha 1: async antes da function
